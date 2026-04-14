@@ -1,0 +1,57 @@
+body {
+  background-color: rgb(241, 223, 201);
+  color: rgb(80, 77, 74);
+}
+.container {
+ border-radius: 40px;
+  background-color: white;
+   position: relative;
+   display: flex;
+  align-items: center;
+  height: 900px;
+  width: 700px;
+  justify-content: center;
+  flex-direction: column;
+  margin: 100px auto;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  
+}
+.comb {
+  margin-top: 90px;
+}
+.p1 {
+width: 600px;
+margin-left: 100px
+}
+.god {
+color:rgb(48, 46, 44)
+}
+.h2 {
+  color: darkmagenta;
+    margin-top: 10px;
+ margin-right: 300px;
+}
+.total {
+  margin-top: -10px;
+  margin-left: -20px;
+}
+.word {
+color:black;
+ font-weight: bold;
+}
+img {
+ position: absolute; 
+  top: 40px; 
+  left: 175; 
+  border-radius: 15px;
+}
+.total2 {
+  margin-left: -60px;
+}
+.ingr {
+  color: rgb(124, 65, 5);
+}
+
+
+
+
